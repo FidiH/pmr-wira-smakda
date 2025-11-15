@@ -1,8 +1,35 @@
 <script>
-  
+  import Header from "$components/Header.svelte"
+  import Hero from "$components/Hero.svelte"
+  import About from "$components/About.svelte"
+  import Footer from "$components/Footer.svelte"
+  import Kegiatan from "$components/Kegiatan.svelte"
+  import Galeri from "$components/Galeri.svelte"
 </script>
 
-<section class="py-2 px-4 rounded-lg m-7 bg-sky-100 text-sky-900 ring-sky-200 ring leading-5">
-<h1 class="font-semibold">Setup</h1>
-<p class="text-sm">my name is fidi</p>
-</section>
+<Header></Header>
+<Hero></Hero>
+<Kegiatan></Kegiatan>
+<Galeri></Galeri>
+<About></About>
+<Footer></Footer>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
