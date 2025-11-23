@@ -3,5 +3,5 @@
 @tailwind utilities;
 
 * {
-    @apply transition transition-all scroll-smooth;
+  @apply transition transition-all scroll-smooth;
 }
